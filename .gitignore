@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# Python
+venv/
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+
+# editor / system files
+.vscode/
+.DS_Store
+Thumbs.db
+*.lock

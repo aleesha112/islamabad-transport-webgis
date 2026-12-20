@@ -1,0 +1,11 @@
+﻿id,name,category,platform_count,lat,lon,source,name_original,inside_boundary
+2,Faizabad,metro_station,1,33.661301,73.082809,Google My Maps (manual),Faizabad Metro Station,False
+3,Airport,metro_station,1,33.555962,72.837364,Google My Maps (manual),Airport Metro Bus Station,False
+115,Madni Chowk,bus_stop,1,33.601179,72.849918,Google My Maps (manual),Madni Chowk,False
+116,Khudadad City,bus_stop,1,33.601392,72.853502,Google My Maps (manual),Khudadad City,False
+117,Pechs,bus_stop,1,33.596273,72.832828,Google My Maps (manual),Pechs,False
+118,Mohri Patak,bus_stop,1,33.595392,72.823049,Google My Maps (manual),Mohri Patak,False
+122,Margalla,bus_stop,1,33.703905,72.824407,Google My Maps (manual),Margalla,False
+161,Koral Chowk,bus_stop,1,33.604713,73.130727,Google My Maps (manual),Koral Chowk,False
+189,Foreign Office Society,bus_stop,1,33.583265,72.932179,Excel (manual),Foreign Office Society,False
+190,Faizabad Bus Terminal,bus_terminal,1,33.660156,73.083352,Excel (manual),Faizabad Bus Terminal,False

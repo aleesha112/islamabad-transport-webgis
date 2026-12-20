@@ -1,0 +1,849 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>new_points</name>
+    <Style id="icon-1899-0288D1-nodesc-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-nodesc-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Garden Avenue</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.107253,33.685547,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Margalla Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1018,33.681219,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawal Chowk Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1096792,33.6879759,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawal Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.111725,33.689327,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawal Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.112909,33.688949,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>School Board Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.116479,33.688965,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawal Dam Colony</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.120372,33.688346,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawal General and Dental Hospital</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.121997,33.631592,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tarlai Farms</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.141388,33.636934,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Post Office Tarlai</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.149093,33.639295,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dak-Khana Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.152994,33.63924,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tarlai Kalan School Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.156169,33.640389,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Capt. Naeem Tufail Shaheed Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.164514,33.644159,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Capt. Naeem Tufail Shaheed Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.163872,33.644858,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HBS General Hospital</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.172319,33.645167,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kulsoom General Hospital</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.17728,33.645149,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ali Pur Bank Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.181031,33.645375,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Khaula Shaheed Model College</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.188907,33.644982,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Satra Meel/ Frash Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.198963,33.643034,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sultana Foundation</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.202602,33.6429,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jhang Sayedan</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.207287,33.642721,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hafta Bazar/ Arslan Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.21261,33.644998,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Thanda Pani</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.220197,33.647316,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Federal Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.228631,33.651654,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>IMCG Thanda Pani</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.225984,33.650344,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Malaal Morh</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.233948,33.651505,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aziz Market</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.238771,33.653415,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Adda Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.230967,33.6209003,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chirah Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2729292,33.6336795,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chirah Old Bus Stand</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2834837,33.6439315,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pagh Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.146211,33.584939,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Korang Town</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.146315,33.581023,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Soan Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1579107,33.569402,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Soan Gardens E Block</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.159098,33.567645,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Naval Anchorage Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1635809,33.562791,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Soan Gardens G Block</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.163918,33.561231,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>River Garden Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1711219,33.55188,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>River Gardens</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.172169,33.550204,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sihala Police Station</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.173512,33.542958,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kaak Pul</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.17869,33.54152,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cadet College Humak</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.169643,33.543296,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Islamabad Model College for Girls Humak</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.161173,33.542571,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>DHA Gate 10</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.157775,33.542348,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jamia Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.153606,33.542027,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Java Road Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1496683,33.5415914,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pulli Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1518744,33.541796,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Burji Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.147059,33.541401,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Model Town Stop/Punjab Oil Mills</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.14275,33.541138,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>RC Chowk Main Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.14017,33.540834,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Model Town Humak</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.13686,33.540561,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Humak Road</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.126899,33.539184,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kahuta Humak Road Junction Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1225162,33.538362,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Suparco</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.179675,33.520418,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>T- Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.179082,33.514471,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Qasim Abad</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2064654,33.4926029,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawat Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1968242,33.4885766,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawat</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.197363,33.49213,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawat Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1965882,33.4971414,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Siyali Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1644285,33.4986934,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bunah Mohra Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1561887,33.5013863,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Apra Mohra Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1610703,33.5035245,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nur Railway Station</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.0131313,33.6291826,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kohinoor Mill Colony</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.987207,33.61637,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mughal Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.964866,33.610844,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>I-14/1 Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.963017,33.608896,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rafiullah Shaheed Chowk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.960617,33.606558,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>I-16 Markaz</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.939928,33.597721,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>PHA Apartments</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.934844,33.595283,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>I-16</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.925342,33.589966,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Noon Village</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          72.926775,33.587713,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aari Syedan</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.281961,33.573837,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dhok Munshi Sherbaz</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.277736,33.570073,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chakian</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.257704,33.56683,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Miana Thub</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.253745,33.566242,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gher Mor Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2450181,33.5637482,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Her Do Gher</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.24119,33.562425,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Her Do Gher School Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.238046,33.561518,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mughal Choak</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.23246,33.5597603,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Markaz Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2268059,33.5578381,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sihala School Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2237093,33.5568915,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hoon Dhamial</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.216351,33.554549,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sihala Railway Crossing</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.204055,33.550758,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sihala Railway Station</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2062454,33.5493762,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sood Gangal</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2260522,33.4988345,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2484299,33.4988213,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name/>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2214683,33.4863898,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dhoke Shah Alam Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.2107099,33.4600997,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawat Chakbeli Road Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1961845,33.47777,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rawat Bridge Bus Stop</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          73.1962046,33.4964088,0
+        </coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

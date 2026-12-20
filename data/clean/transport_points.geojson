@@ -1,0 +1,5153 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Stock Exchange",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Stock Exchange Metrobus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.059377,
+          33.711661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Faizabad",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Faizabad Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.082809,
+          33.661301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Airport",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Airport Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.837364,
+          33.555962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Parade Ground",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Parade Ground Metrobus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.08442,
+          33.724721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Faiz Ahmed Faiz",
+        "category": "metro_station",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "Faiz Ahmed Faiz Metro Bus Station | Faiz Ahmed Faiz Metro Bus Station (H-8 Entrance)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.054734,
+          33.675825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "7th Avenue",
+        "category": "metro_station",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "7th Avenue Metro Bus Station | 7th Avenue, Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.071915,
+          33.718208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "NUST/G-13 West",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "NUST/G-13 West Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.981763,
+          33.649544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Shaheed-e-Millat",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Shaheed-e-Millat Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.077962,
+          33.721344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Ibn-e-Sina G-9/3",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Ibn-e-Sina Metrobus Station G-9/3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.037899,
+          33.696217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Kashmir Highway Station",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Kashmir Highway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.047958,
+          33.684098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Khayaban-e-Johar",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Khayaban-e-Johar Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.059263,
+          33.669162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Potohar",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Potohar Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.063746,
+          33.661592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Mandi Morh",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Mandi Morh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.032568,
+          33.635727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Rawalpindi Bus Terminal",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Rawalpindi Bus Terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.031363,
+          33.635067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Pir Wadahi",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pir Wadahi Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.031868,
+          33.635885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Pully Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pully Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.037624,
+          33.637941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "CDA 1",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "CDA 1 Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.043466,
+          33.640842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "CDA Stop",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "CDA Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.04409,
+          33.641481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "Khalid Hospital",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "Khalid Hospital Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.049496,
+          33.644491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "Amin Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Amin Town Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.051384,
+          33.64509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "Kacha",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Kacha Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.051102,
+          33.645653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "Katarian Pull",
+        "category": "bus_stop",
+        "platform_count": 4,
+        "source": "Google My Maps (manual)",
+        "name_original": "Katarian Pull | Katarian Pull Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.052759,
+          33.646221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "Katarian Chungi",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "Katarian Chungi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.058117,
+          33.648805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "Pindora Chungi",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pindora Chungi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.064019,
+          33.65195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "Iesco",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Iesco"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.037623,
+          33.647403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "I-10 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "I-10 Markaz Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.037013,
+          33.646265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "Kurang Road Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Kurang Road Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.030529,
+          33.64371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "Sabzi Mandi",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Sabzi Mandi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.031201,
+          33.63975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "Mandi Morh",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Mandi Morh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.034076,
+          33.636756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "I.J.P. Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "I.J.P. Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.030396,
+          33.63454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "Fauji Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Fauji Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.027182,
+          33.632868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "Carriage Factory",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Carriage Factory"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.022803,
+          33.630122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "Pak Secretariat",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pak Secretariat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.091948,
+          33.73491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "Said Pur Village",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Said Pur Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.067099,
+          33.740548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "F-6",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "F-6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.069593,
+          33.735473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "Murghzar Zoo",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Murghzar Zoo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.062997,
+          33.732021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "Kohsar Road/F-7 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Kohsar Road/F-7 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.052575,
+          33.726785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "Parveen Shakir Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Parveen Shakir Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.045049,
+          33.722896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "name": "Naval Complex",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Naval Complex"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.03796,
+          33.71915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "name": "Fazaia Housing Scheme",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Fazaia Housing Scheme"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.020878,
+          33.709873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "name": "F-9 Park",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "F-9 Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.028787,
+          33.710003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "name": "Shaheen Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Shaheen Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.02653,
+          33.712231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "Pakistan gate",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pakistan gate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.00883,
+          33.702252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "Katchery",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Katchery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.039238,
+          33.708957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "name": "Imcb F-8",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Imcb F-8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.041167,
+          33.706375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "name": "PIMS",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "PIMS Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.047757,
+          33.70583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "name": "PIMS Bay 1",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "PIMS Bay 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.048399,
+          33.706036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "name": "Pims",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pims"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.050566,
+          33.705411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "name": "Children Hospital",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Children Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.055619,
+          33.705313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "name": "Block 03 PHA Apartments",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Block 03 PHA Apartments"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.058118,
+          33.700621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "name": "Rescue 15",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Rescue 15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.059626,
+          33.700021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "name": "TNT",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (manual)",
+        "name_original": "TNT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.062175,
+          33.697098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 53,
+        "name": "Zero Point",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Zero Point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.069214,
+          33.695613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 54,
+        "name": "Fire Brigade G-7",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Fire Brigade G-7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.073617,
+          33.699433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 55,
+        "name": "Salai Centre",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Salai Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0665,
+          33.702785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 56,
+        "name": "Bank Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Bank Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.061972,
+          33.70044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 57,
+        "name": "Sitara Market",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Sitara Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.066935,
+          33.705864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 58,
+        "name": "Pully Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pully Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.070472,
+          33.70697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 59,
+        "name": "Tanki Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Tanki Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.067211,
+          33.708247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 60,
+        "name": "Service Morh Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Service Morh Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.065139,
+          33.712381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 61,
+        "name": "Iqbal Hall",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Iqbal Hall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.074927,
+          33.709056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 62,
+        "name": "7th Avenue Station",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "7th Avenue Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.071298,
+          33.717887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63,
+        "name": "Unnamed stop (check)",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Unnamed stop (check)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.086941,
+          33.724477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 64,
+        "name": "NADRA Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "NADRA Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.09555,
+          33.719901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 65,
+        "name": "ICB College",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "ICB College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.089119,
+          33.717332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 66,
+        "name": "Metropolitan Corporation",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Metropolitan Corporation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.087837,
+          33.715587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 67,
+        "name": "Melody Market",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Melody Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.084342,
+          33.714579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 68,
+        "name": "Abpara Market",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Abpara Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.088776,
+          33.709325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 69,
+        "name": "Bari Imam Adda",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Bari Imam Adda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.090179,
+          33.70854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 70,
+        "name": "Aabpara",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Aabpara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.091065,
+          33.708618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 71,
+        "name": "Youth Hostel",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Youth Hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.091636,
+          33.710142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 72,
+        "name": "F-10 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "F-10 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.01256,
+          33.694518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 73,
+        "name": "IMCG F-10/2",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "IMCG F-10/2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.003012,
+          33.689466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 74,
+        "name": "F-10/F-11 Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "F-10/F-11 Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.996949,
+          33.686745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 75,
+        "name": "Major Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Major Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.994119,
+          33.685881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 76,
+        "name": "OPF Girls College",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "OPF Girls College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.984957,
+          33.68563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 77,
+        "name": "F-11 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "F-11 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.98885,
+          33.68287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 78,
+        "name": "Federal Government College",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Federal Government College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.996327,
+          33.678935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 79,
+        "name": "Wagon Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Wagon Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.020405,
+          33.681996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 80,
+        "name": "College Morh",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "College Morh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.018374,
+          33.680964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 81,
+        "name": "PHA Flats",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "PHA Flats"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.011805,
+          33.675342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 82,
+        "name": "Tanki Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Tanki Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.009883,
+          33.674113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 83,
+        "name": "G-10/G-11",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "G-10/G-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.007284,
+          33.672989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 84,
+        "name": "Faizan-e-Madina G-11",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Faizan-e-Madina G-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.001973,
+          33.669904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 85,
+        "name": "Mehrabad",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Mehrabad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.989695,
+          33.666339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 86,
+        "name": "A.K Bari Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "A.K Bari Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.002407,
+          33.662253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 87,
+        "name": "Police Foundation",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Police Foundation Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.006227,
+          33.663389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 88,
+        "name": "G-10",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "G-10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.015351,
+          33.667166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 89,
+        "name": "Hammad Uddin Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Hammad Uddin Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.993377,
+          33.674692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 90,
+        "name": "NUST",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "NUST Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.992473,
+          33.656867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 91,
+        "name": "Nust",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Nust Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.996627,
+          33.655319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 92,
+        "name": "G-13/4",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "G-13/4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.977619,
+          33.649082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 93,
+        "name": "Usman Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Usman Chowk Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.955291,
+          33.645783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 94,
+        "name": "Islamabad Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Islamabad Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.964062,
+          33.64295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 95,
+        "name": "Golra Morh",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Golra Morh Metro Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.962435,
+          33.641637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 96,
+        "name": "Golra Morr",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Golra Morr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.961684,
+          33.640654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 97,
+        "name": "Sain Mirchoo Darbar H-13",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Sain Mirchoo Darbar H-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.964582,
+          33.639853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 98,
+        "name": "Rawalpindi Bus Terminal",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Rawalpindi Bus Terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.941504,
+          33.627867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 99,
+        "name": "Faisal Movers, City Terminal, Islamabad",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Faisal Movers, City Terminal, Islamabad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.944318,
+          33.628011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 100,
+        "name": "Chongi No 26",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Chongi No 26 Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.934731,
+          33.627628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 101,
+        "name": "G-15/H-15",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "G-15/H-15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.930559,
+          33.625513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 102,
+        "name": "G-16/H-16",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "G-16/H-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.923133,
+          33.620489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 103,
+        "name": "G-16/1",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "G-16/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.91403,
+          33.616487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 104,
+        "name": "Masjid Abu Al Qasim",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Masjid Abu Al Qasim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9004,
+          33.609547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 105,
+        "name": "E-11 Street 12",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "E-11 Street 12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.981215,
+          33.70049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 106,
+        "name": "Islamabad International Hospital",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Islamabad International Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.968611,
+          33.703324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 107,
+        "name": "D-12 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "D-12 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.95075,
+          33.700722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 108,
+        "name": "Iesco D-12",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Iesco D-12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.953562,
+          33.697298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 109,
+        "name": "Islamabad Bus Terminal",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Islamabad Bus Terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9562,
+          33.688941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 110,
+        "name": "Golra sharif",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Golra sharif"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.982119,
+          33.689075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 111,
+        "name": "Shah Allah Ditta",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Shah Allah Ditta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.929368,
+          33.705551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 112,
+        "name": "Golra Railway Station",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Golra Railway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.947631,
+          33.670569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 113,
+        "name": "Tarnoul",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Tarnoul"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.907667,
+          33.650162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 114,
+        "name": "Tarnol Railway Interchange",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Tarnol Railway Interchange"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.910788,
+          33.649769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 115,
+        "name": "Madni Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Madni Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.849918,
+          33.601179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 116,
+        "name": "Khudadad City",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Khudadad City"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.853502,
+          33.601392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 117,
+        "name": "Pechs",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Pechs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.832828,
+          33.596273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 118,
+        "name": "Mohri Patak",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Mohri Patak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.823049,
+          33.595392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 119,
+        "name": "B-17 Gate no. 1",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "B-17 Gate no. 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.839644,
+          33.687913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 120,
+        "name": "C-16",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "C-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.875496,
+          33.687427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 121,
+        "name": "B-17 Gate no. 2",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "B-17 Gate no. 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.834548,
+          33.69492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 122,
+        "name": "Margalla",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Margalla"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.824407,
+          33.703905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 123,
+        "name": "Sangjani Railway Station",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Sangjani Railway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.850404,
+          33.696354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 124,
+        "name": "C-14",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "C-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.899729,
+          33.695781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 125,
+        "name": "Faisal Masjid",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Faisal Masjid"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.040138,
+          33.727406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 126,
+        "name": "F-6",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "F-6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.066542,
+          33.734109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 127,
+        "name": "Aiwan e Sadar Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Aiwan e Sadar Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.108468,
+          33.733907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 128,
+        "name": "Diplomatic Enclave Gate no 04",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Diplomatic Enclave Gate no 04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.110717,
+          33.730854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 129,
+        "name": "Nigerian Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Nigerian Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.104916,
+          33.725378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 130,
+        "name": "Iran. British and Indian Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Iran. British and Indian Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1094,
+          33.723907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 131,
+        "name": "German. Indonesia and Barma Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "German. Indonesia and Barma Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.104098,
+          33.72299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 132,
+        "name": "Radio Pakistan",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Radio Pakistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.100748,
+          33.72224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 133,
+        "name": "Thailand. Italy and France Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Thailand. Italy and France Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.108419,
+          33.717517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 134,
+        "name": "Lodges Park",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Lodges Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.098517,
+          33.715964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 135,
+        "name": "Foreign Affairs Office",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Foreign Affairs Office"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.100946,
+          33.712622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 136,
+        "name": "Dhokri Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Dhokri Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.106167,
+          33.711336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 137,
+        "name": "American Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "American Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.116365,
+          33.723573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 138,
+        "name": "Tajikistan and Poland Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Tajikistan and Poland Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.124621,
+          33.730355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 139,
+        "name": "Qatar and Philippines Embassy",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Qatar and Philippines Embassy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.133104,
+          33.73044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 140,
+        "name": "C-Type Quaid e Azam Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "C-Type Quaid e Azam Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.124857,
+          33.744791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 141,
+        "name": "D-Type Quaid e Azam Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "D-Type Quaid e Azam Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.120709,
+          33.744763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 142,
+        "name": "Babul Quaid",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Babul Quaid"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.129509,
+          33.74494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 143,
+        "name": "Bari Imam",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Bari Imam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.109435,
+          33.743509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 144,
+        "name": "Bari Imam Link Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Bari Imam Link Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.148665,
+          33.732577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 145,
+        "name": "Malpur",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Malpur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.144569,
+          33.729743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 146,
+        "name": "Jillani",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Jillani Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.167572,
+          33.734891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 147,
+        "name": "Barakahu Terminal",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Barakahu Terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.16548,
+          33.735462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 148,
+        "name": "Shahdara",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Shahdara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.159257,
+          33.734789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 149,
+        "name": "Col. Ammanullah Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Col. Ammanullah Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.174714,
+          33.73686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 150,
+        "name": "Bhera Pull",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Bhera Pull"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.189024,
+          33.744909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 151,
+        "name": "Traders Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Traders Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.205359,
+          33.75382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 152,
+        "name": "Phulgran",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Phulgran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.212731,
+          33.758036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 153,
+        "name": "Satra Meel",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Satra Meel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.222858,
+          33.764234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 154,
+        "name": "Satra Meel",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Satra Meel Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.219349,
+          33.763611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 155,
+        "name": "Al Wadi Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Al Wadi Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.219324,
+          33.762569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 156,
+        "name": "Punjab College",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Punjab College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.218018,
+          33.761207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 157,
+        "name": "Dhok Badam",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Dhok Badam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.215513,
+          33.758768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 158,
+        "name": "Akbar Niazi Hospital",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Akbar Niazi Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.210827,
+          33.757251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 159,
+        "name": "EV-02 Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "EV-02 Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.132706,
+          33.606306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 160,
+        "name": "Koral Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Koral Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.132689,
+          33.604061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 161,
+        "name": "Koral Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Koral Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.130727,
+          33.604713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 162,
+        "name": "Gangal",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Gangal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.126095,
+          33.612935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 163,
+        "name": "Koral Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Koral Town Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.128522,
+          33.609659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 164,
+        "name": "Fazaia",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Fazaia Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.120317,
+          33.620627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 165,
+        "name": "Khanna Pul",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Khanna Pul"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.116792,
+          33.627244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 166,
+        "name": "Khanna Pul",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Khanna Pul"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.115919,
+          33.629176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 167,
+        "name": "Kuri Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Kuri Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.10404,
+          33.64272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 168,
+        "name": "Iqbal Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Iqbal Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.101725,
+          33.64583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 169,
+        "name": "Dhok Kala Khan",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Dhok Kala Khan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.095959,
+          33.653279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 170,
+        "name": "Faizabad",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Faizabad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.086741,
+          33.664545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 171,
+        "name": "Sanam Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Sanam Chowk Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.126888,
+          33.632724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 172,
+        "name": "Burmma",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (manual)",
+        "name_original": "Burmma Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.132687,
+          33.633609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 173,
+        "name": "Kashmir Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Kashmir Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.105211,
+          33.70849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 174,
+        "name": "F-6 Super Market",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "F-6 Super Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.076257,
+          33.730452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 175,
+        "name": "F-8 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "F-8 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.036821,
+          33.714313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 176,
+        "name": "G-6 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "G-6 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.085589,
+          33.716078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 177,
+        "name": "G-7 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "G-7 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.067779,
+          33.707396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 178,
+        "name": "G-8 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "G-8 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.048443,
+          33.698278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 179,
+        "name": "G-9 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "G-9 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.034554,
+          33.688614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 180,
+        "name": "G-10 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "G-10 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.018457,
+          33.679887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 181,
+        "name": "G-11 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "G-11 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.997911,
+          33.669796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 182,
+        "name": "I-8 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "I-8 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.074843,
+          33.669052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 183,
+        "name": "E-11 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "E-11 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.976157,
+          33.70248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 184,
+        "name": "Rawal Dam Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Rawal Dam Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1128,
+          33.691714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 185,
+        "name": "Bhara Kahu",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Bhara Kahu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.180189,
+          33.740225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 186,
+        "name": "Centaurus Mall",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Centaurus Mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.049889,
+          33.708061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 187,
+        "name": "Quaid-i-Azam University",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Quaid-i-Azam University"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.136468,
+          33.747778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 188,
+        "name": "Kachnar Park",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Kachnar Park Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.080611,
+          33.673906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 189,
+        "name": "Foreign Office Society",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Foreign Office Society"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.932179,
+          33.583265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 190,
+        "name": "Faizabad Bus Terminal",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Faizabad Bus Terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.083352,
+          33.660156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 191,
+        "name": "Daewoo Express Terminal",
+        "category": "bus_terminal",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Daewoo Express Terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.078675,
+          33.662861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 192,
+        "name": "Islamabad Railway Station",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Islamabad Railway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.046914,
+          33.66391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 193,
+        "name": "Sohan station",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Sohan station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.088701,
+          33.663542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 194,
+        "name": "Margalla Railway Station",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Margalla Railway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.047214,
+          33.663589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 195,
+        "name": "IJP",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "IJP Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.071967,
+          33.656078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 196,
+        "name": "Chaman",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Chaman Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.042908,
+          33.690261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 197,
+        "name": "NHA",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "NHA Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.034286,
+          33.67812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 198,
+        "name": "IIUI",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "IIUI Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.015491,
+          33.667231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 199,
+        "name": "High Court",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "High Court Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.015418,
+          33.667345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 200,
+        "name": "26 Number Chungi",
+        "category": "metro_station",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "26 Number Chungi Metro Bus Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.944732,
+          33.632221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 201,
+        "name": "Gulberg Greens",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Gulberg Greens Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.138089,
+          33.598575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 202,
+        "name": "Lake View Park",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Excel (manual)",
+        "name_original": "Lake View Park Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.135444,
+          33.723144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 203,
+        "name": "Garden Avenue",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Garden Avenue"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.107253,
+          33.685547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 204,
+        "name": "Margalla Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Margalla Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1018,
+          33.681219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 205,
+        "name": "Rawal Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawal Chowk Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.109679,
+          33.687976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 206,
+        "name": "Rawal Town",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawal Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.112317,
+          33.689138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 207,
+        "name": "School Board Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "School Board Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.116479,
+          33.688965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 208,
+        "name": "Rawal Dam Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawal Dam Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.120372,
+          33.688346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 209,
+        "name": "Rawal General and Dental Hospital",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawal General and Dental Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.121997,
+          33.631592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 210,
+        "name": "Tarlai Farms",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Tarlai Farms"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.141388,
+          33.636934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 211,
+        "name": "Post Office Tarlai",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Post Office Tarlai"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.149093,
+          33.639295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 212,
+        "name": "Dak-Khana Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Dak-Khana Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.152994,
+          33.63924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 213,
+        "name": "Tarlai Kalan School Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Tarlai Kalan School Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.156169,
+          33.640389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 214,
+        "name": "Capt. Naeem Tufail Shaheed Chowk",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (new points)",
+        "name_original": "Capt. Naeem Tufail Shaheed Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.164193,
+          33.644509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 215,
+        "name": "HBS General Hospital",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "HBS General Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.172319,
+          33.645167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 216,
+        "name": "Kulsoom General Hospital",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Kulsoom General Hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17728,
+          33.645149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 217,
+        "name": "Ali Pur Bank Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Ali Pur Bank Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.181031,
+          33.645375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 218,
+        "name": "Khaula Shaheed Model College",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Khaula Shaheed Model College"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.188907,
+          33.644982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 219,
+        "name": "Satra Meel/ Frash Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Satra Meel/ Frash Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.198963,
+          33.643034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 220,
+        "name": "Sultana Foundation",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Sultana Foundation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.202602,
+          33.6429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 221,
+        "name": "Jhang Sayedan",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Jhang Sayedan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.207287,
+          33.642721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 222,
+        "name": "Hafta Bazar/ Arslan Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Hafta Bazar/ Arslan Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21261,
+          33.644998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 223,
+        "name": "Thanda Pani",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Thanda Pani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.220197,
+          33.647316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 224,
+        "name": "Federal Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Federal Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.228631,
+          33.651654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 225,
+        "name": "IMCG Thanda Pani",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "IMCG Thanda Pani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.225984,
+          33.650344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 226,
+        "name": "Malaal Morh",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Malaal Morh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.233948,
+          33.651505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 227,
+        "name": "Aziz Market",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Aziz Market"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.238771,
+          33.653415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 228,
+        "name": "Adda",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Adda Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.230967,
+          33.6209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 229,
+        "name": "Chirah",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Chirah Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.272929,
+          33.633679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 230,
+        "name": "Chirah Old Bus Stand",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Chirah Old Bus Stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.283484,
+          33.643932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 231,
+        "name": "Pagh Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Pagh Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.146211,
+          33.584939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 232,
+        "name": "Korang Town",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Korang Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.146315,
+          33.581023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 233,
+        "name": "Soan",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Soan Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.157911,
+          33.569402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 234,
+        "name": "Soan Gardens E Block",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Soan Gardens E Block"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.159098,
+          33.567645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 235,
+        "name": "Naval Anchorage",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Naval Anchorage Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.163581,
+          33.562791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 236,
+        "name": "Soan Gardens G Block",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Soan Gardens G Block"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.163918,
+          33.561231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 237,
+        "name": "River Garden",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "River Garden Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.171122,
+          33.55188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 238,
+        "name": "River Gardens",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "River Gardens"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.172169,
+          33.550204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 239,
+        "name": "Sihala Police Station",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Sihala Police Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.173512,
+          33.542958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 240,
+        "name": "Kaak Pul",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Kaak Pul"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17869,
+          33.54152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 241,
+        "name": "Cadet College Humak",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Cadet College Humak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.169643,
+          33.543296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 242,
+        "name": "Islamabad Model College for Girls Humak",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Islamabad Model College for Girls Humak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.161173,
+          33.542571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 243,
+        "name": "DHA Gate 10",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "DHA Gate 10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.157775,
+          33.542348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 244,
+        "name": "Jamia Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Jamia Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.153606,
+          33.542027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 245,
+        "name": "Java Road Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Java Road Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.149668,
+          33.541591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 246,
+        "name": "Pulli Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Pulli Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.151874,
+          33.541796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 247,
+        "name": "Burji Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Burji Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.147059,
+          33.541401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 248,
+        "name": "Model Town Stop/Punjab Oil Mills",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Model Town Stop/Punjab Oil Mills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.14275,
+          33.541138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 249,
+        "name": "RC Chowk Main Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "RC Chowk Main Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.14017,
+          33.540834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 250,
+        "name": "Model Town Humak",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Model Town Humak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.13686,
+          33.540561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 251,
+        "name": "Humak Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Humak Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.126899,
+          33.539184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 252,
+        "name": "Kahuta Humak Road Junction",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Kahuta Humak Road Junction Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.122516,
+          33.538362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 253,
+        "name": "Suparco",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Suparco"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.179675,
+          33.520418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 254,
+        "name": "T- Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "T- Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.179082,
+          33.514471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 255,
+        "name": "Qasim Abad",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Qasim Abad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.206465,
+          33.492603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 256,
+        "name": "Rawat",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawat Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.196824,
+          33.488577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 257,
+        "name": "Rawat",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.197363,
+          33.49213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 258,
+        "name": "Rawat",
+        "category": "bus_stop",
+        "platform_count": 2,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawat Bridge Bus Stop | Rawat Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.196396,
+          33.496775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 259,
+        "name": "Siyali",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Siyali Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.164428,
+          33.498693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 260,
+        "name": "Bunah Mohra",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Bunah Mohra Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.156189,
+          33.501386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 261,
+        "name": "Apra Mohra",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Apra Mohra Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.16107,
+          33.503524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 262,
+        "name": "Nur Railway Station",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Nur Railway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.013131,
+          33.629183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 263,
+        "name": "Kohinoor Mill Colony",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Kohinoor Mill Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.987207,
+          33.61637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 264,
+        "name": "Mughal Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Mughal Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.964866,
+          33.610844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 265,
+        "name": "I-14/1 Park",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "I-14/1 Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.963017,
+          33.608896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 266,
+        "name": "Rafiullah Shaheed Chowk",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rafiullah Shaheed Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.960617,
+          33.606558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 267,
+        "name": "I-16 Markaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "I-16 Markaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.939928,
+          33.597721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 268,
+        "name": "PHA Apartments",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "PHA Apartments"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.934844,
+          33.595283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 269,
+        "name": "I-16",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "I-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.925342,
+          33.589966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 270,
+        "name": "Noon Village",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Noon Village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.926775,
+          33.587713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 271,
+        "name": "Aari Syedan",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Aari Syedan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.281961,
+          33.573837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 272,
+        "name": "Dhok Munshi Sherbaz",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Dhok Munshi Sherbaz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.277736,
+          33.570073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 273,
+        "name": "Chakian",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Chakian"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.257704,
+          33.56683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 274,
+        "name": "Miana Thub",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Miana Thub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.253745,
+          33.566242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 275,
+        "name": "Gher Mor",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Gher Mor Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.245018,
+          33.563748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 276,
+        "name": "Her Do Gher",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Her Do Gher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.24119,
+          33.562425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 277,
+        "name": "Her Do Gher School Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Her Do Gher School Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.238046,
+          33.561518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 278,
+        "name": "Mughal Choak",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Mughal Choak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.23246,
+          33.55976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 279,
+        "name": "Markaz Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Markaz Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.226806,
+          33.557838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 280,
+        "name": "Sihala School Stop",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Sihala School Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.223709,
+          33.556891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 281,
+        "name": "Hoon Dhamial",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Hoon Dhamial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.216351,
+          33.554549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 282,
+        "name": "Sihala Railway Crossing",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Sihala Railway Crossing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.204055,
+          33.550758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 283,
+        "name": "Sihala Railway Station",
+        "category": "railway_station",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Sihala Railway Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.206245,
+          33.549376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 284,
+        "name": "Sood Gangal",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Sood Gangal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.226052,
+          33.498835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 285,
+        "name": "Dhoke Shah Alam",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Dhoke Shah Alam Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21071,
+          33.4601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 286,
+        "name": "Rawat Chakbeli Road",
+        "category": "bus_stop",
+        "platform_count": 1,
+        "source": "Google My Maps (new points)",
+        "name_original": "Rawat Chakbeli Road Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.196185,
+          33.47777
+        ]
+      }
+    }
+  ]
+}

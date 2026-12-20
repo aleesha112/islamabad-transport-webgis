@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Islamabad Mobility Atlas</title>
+  <meta name="description" content="An interactive Web GIS of Islamabad's Metrobus stations, feeder routes and bus stops, with live spatial analysis powered by PostGIS.">
+  <meta name="theme-color" content="#070b0a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%233ddc97'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23052016' stroke-width='3'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+
+<body class="is-landing">
+
+  <!-- =====================================================================
+       MAP APPLICATION (sits underneath the landing page until the visitor enters)
+       ===================================================================== -->
+  <main id="app" aria-label="Interactive transport map">
+    <div id="map"></div>
+
+    <aside id="panel" class="panel glass" aria-label="Map controls">
+      <div class="panel-head">
+        <button id="btn-back" class="icon-btn" type="button" aria-label="Back to overview" title="Back to overview">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="brand-mini"><span class="logo-mark"></span><span class="brand-name">Islamabad Mobility Atlas</span></div>
+        <button id="btn-collapse" class="icon-btn only-mobile" type="button" aria-label="Collapse panel">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg>
+        </button>
+      </div>
+
+      <div class="search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input id="search-input" type="search" placeholder="Search a stop or station" autocomplete="off" aria-label="Search stops" aria-controls="search-results">
+        <ul id="search-results" class="results" role="listbox" hidden></ul>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="Panel sections">
+        <button class="tab is-active" role="tab" data-tab="layers" type="button">Layers</button>
+        <button class="tab" role="tab" data-tab="routes" type="button">Routes</button>
+        <button class="tab" role="tab" data-tab="nearby" type="button">Nearby</button>
+        <button class="tab" role="tab" data-tab="insights" type="button">Insights</button>
+      </nav>
+
+      <div class="panel-body">
+
+        <!-- LAYERS -->
+        <section id="tab-layers" class="tab-pane is-active" role="tabpanel">
+          <h3 class="eyebrow">Transit points</h3>
+          <label class="toggle"><input type="checkbox" data-layer="metro_station" checked><span class="switch"></span><span class="dot" style="--c:#ff5a6e"></span><span class="t-name">Metrobus stations</span><span class="count" data-count-cat="metro_station"></span></label>
+          <label class="toggle"><input type="checkbox" data-layer="bus_stop" checked><span class="switch"></span><span class="dot" style="--c:#3ddc97"></span><span class="t-name">Bus stops</span><span class="count" data-count-cat="bus_stop"></span></label>
+          <label class="toggle"><input type="checkbox" data-layer="bus_terminal" checked><span class="switch"></span><span class="dot" style="--c:#fbbf24"></span><span class="t-name">Bus terminals</span><span class="count" data-count-cat="bus_terminal"></span></label>
+          <label class="toggle"><input type="checkbox" data-layer="railway_station" checked><span class="switch"></span><span class="dot" style="--c:#a78bfa"></span><span class="t-name">Railway stations</span><span class="count" data-count-cat="railway_station"></span></label>
+          <label class="toggle sub"><input type="checkbox" id="opt-clip-stops"><span class="switch"></span><span class="t-name">Hide stops outside Islamabad <em>(ST_Intersects)</em></span></label>
+
+          <h3 class="eyebrow">Network and analysis</h3>
+          <label class="toggle"><input type="checkbox" data-layer="routes" checked><span class="switch"></span><span class="dot line" style="--c:#fb923c"></span><span class="t-name">Routes</span></label>
+          <label class="toggle sub"><input type="checkbox" id="opt-clip"><span class="switch"></span><span class="t-name">Clip routes to Islamabad <em>(ST_Intersection)</em></span></label>
+          <label class="toggle"><input type="checkbox" data-layer="grid"><span class="switch"></span><span class="dot sq" style="--c:#f43f5e"></span><span class="t-name">Accessibility grid (1 km)</span></label>
+          <label class="toggle"><input type="checkbox" data-layer="sectors"><span class="switch"></span><span class="dot sq outline" style="--c:#7dd3fc"></span><span class="t-name">Sectors <em>(partial)</em></span></label>
+          <label class="toggle"><input type="checkbox" data-layer="boundary" checked><span class="switch"></span><span class="dot sq outline" style="--c:#3ddc97"></span><span class="t-name">Islamabad boundary</span></label>
+
+          <h3 class="eyebrow">Basemap</h3>
+          <div class="segmented" role="radiogroup" aria-label="Basemap">
+            <label><input type="radio" name="basemap" value="dark" checked><span>Dark</span></label>
+            <label><input type="radio" name="basemap" value="light"><span>Light</span></label>
+            <label><input type="radio" name="basemap" value="satellite"><span>Satellite</span></label>
+          </div>
+        </section>
+
+        <!-- ROUTES -->
+        <section id="tab-routes" class="tab-pane" role="tabpanel">
+          <p class="hint">Pick a route to trace it on the map and list the stops it serves.</p>
+          <ul id="route-list" class="route-list"></ul>
+          <div id="route-detail" class="detail-card" hidden></div>
+        </section>
+
+        <!-- NEARBY -->
+        <section id="tab-nearby" class="tab-pane" role="tabpanel">
+          <p class="hint">Choose a point on the map and the server answers with PostGIS: the nearest stops, or every stop inside a radius.</p>
+          <div class="segmented" role="radiogroup" aria-label="Query type">
+            <label><input type="radio" name="nearby-mode" value="nearest" checked><span>Nearest 5</span></label>
+            <label><input type="radio" name="nearby-mode" value="within"><span>Within radius</span></label>
+          </div>
+          <div id="radius-row" class="radius-row" hidden>
+            <label for="radius">Radius</label>
+            <input id="radius" type="range" min="200" max="2000" step="100" value="500">
+            <output id="radius-out">500 m</output>
+          </div>
+          <div class="btn-row">
+            <button id="btn-pick" class="btn btn-primary" type="button">Click a point on the map</button>
+            <button id="btn-clear-nearby" class="btn btn-ghost" type="button">Clear</button>
+          </div>
+          <div id="nearby-summary" class="summary" hidden></div>
+          <ul id="nearby-results" class="stop-list"></ul>
+        </section>
+
+        <!-- INSIGHTS -->
+        <section id="tab-insights" class="tab-pane" role="tabpanel">
+          <div id="insight-cards" class="cards"></div>
+          <h3 class="eyebrow">Stops by category</h3>
+          <div id="category-bars" class="bars"></div>
+          <h3 class="eyebrow">How far is the nearest stop?</h3>
+          <div id="access-bars" class="bars"></div>
+          <p class="note">Distances are measured in a straight line from the centre of each 1 km grid cell to the nearest mapped stop. The study area includes the Margalla Hills, Rawal Lake and rural land, and the stop data was collected by the group, so these figures describe the mapped network, not the full city.</p>
+        </section>
+      </div>
+    </aside>
+
+    <div id="legend" class="legend glass" hidden>
+      <h4>Distance to nearest stop</h4>
+      <ul>
+        <li><span style="background:#22c55e"></span>Up to 300 m</li>
+        <li><span style="background:#a3e635"></span>300 to 500 m</li>
+        <li><span style="background:#fbbf24"></span>500 m to 1 km</li>
+        <li><span style="background:#f43f5e"></span>More than 1 km</li>
+      </ul>
+    </div>
+
+    <div id="hud" class="hud" aria-label="Network summary">
+      <div class="hud-item"><b data-hud="stops">-</b><span>Stops mapped</span></div>
+      <div class="hud-item"><b data-hud="metro">-</b><span>Metrobus stations</span></div>
+      <div class="hud-item"><b data-hud="routes">-</b><span>Routes</span></div>
+      <div class="hud-item"><b data-hud="coverage">-</b><span>Area within 500 m of a stop</span></div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <!-- =====================================================================
+       LANDING PAGE (slides up to reveal the map)
+       ===================================================================== -->
+  <div id="landing">
+    <header class="nav" id="nav">
+      <a class="brand" href="#top" data-scroll aria-label="Islamabad Mobility Atlas">
+        <span class="logo-mark"></span>
+        <span class="brand-text">Islamabad<br><small>Mobility Atlas</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#top" data-scroll>Home</a>
+        <a href="#features" data-scroll>Features</a>
+        <a href="#data" data-scroll>Data</a>
+      </nav>
+      <button class="pill pill-outline js-enter" type="button">Open the map</button>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-bg" id="hero-bg"><div class="hero-img"></div></div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <p class="kicker rise" style="--d:.05s">Public transport and mobility Web GIS</p>
+        <h1 class="rise" style="--d:.15s">Islamabad's transit,<br>mapped end to end.</h1>
+        <p class="lead rise" style="--d:.3s">Explore Metrobus stations, feeder routes and bus stops, then ask the database who can reach a stop on foot. Every answer is a live PostGIS spatial query.</p>
+        <div class="cta rise" style="--d:.45s">
+          <button class="pill pill-solid js-enter" type="button">
+            Explore the map
+            <span class="arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </button>
+          <a class="link" href="#features" data-scroll>Learn more</a>
+        </div>
+      </div>
+
+      <div class="hero-stats rise" style="--d:.6s">
+        <div class="stat"><span class="num" data-count="stops">0</span><span class="label">Stops and stations mapped</span></div>
+        <div class="stat"><span class="num" data-count="metro">0</span><span class="label">Metrobus stations</span></div>
+        <div class="stat"><span class="num" data-count="routes">0</span><span class="label">Routes traced</span></div>
+        <div class="stat"><span class="num" data-count="area">0</span><span class="unit">km²</span><span class="label">Study area, Islamabad Capital Territory</span></div>
+      </div>
+
+      <a class="scroll-cue" href="#features" data-scroll aria-label="Scroll to features"><span></span></a>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head">
+        <p class="kicker">What you can do</p>
+        <h2>Three questions the map can answer</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="f-num">01</span>
+          <h3>Where is the nearest stop?</h3>
+          <p>Click anywhere in Islamabad. The server returns the closest stops with distance and walking time, or every stop inside a radius you choose.</p>
+          <code>ST_Distance · ST_DWithin</code>
+        </article>
+        <article class="feature">
+          <span class="f-num">02</span>
+          <h3>Which stops does a route serve?</h3>
+          <p>Trace a Metrobus line or feeder route and see the stops that sit along it, with the line drawn as it follows the road.</p>
+          <code>ST_Intersection · ST_DWithin</code>
+        </article>
+        <article class="feature">
+          <span class="f-num">03</span>
+          <h3>Where are the access gaps?</h3>
+          <p>A 1 km grid over the Capital Territory shows how far each area is from the nearest stop and from the nearest Metrobus station.</p>
+          <code>ST_Intersects · KNN index</code>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="data">
+      <div class="section-head">
+        <p class="kicker">Data and method</p>
+        <h2>Built on open data and careful digitising</h2>
+      </div>
+      <div class="data-grid">
+        <div>
+          <p>Stops and stations were collected by the project group using Google My Maps as a visual reference and combined with route geometry from OpenStreetMap. Some feeder routes were generated by snapping ordered stops to the road network, so their shape is approximate.</p>
+          <p class="muted">Map data © OpenStreetMap contributors. Sector polygons from OpenStreetMap are incomplete, which is why the accessibility analysis uses a regular grid.</p>
+        </div>
+        <ul class="stack">
+          <li>PostgreSQL + PostGIS</li>
+          <li>Flask + GeoAlchemy2 REST API</li>
+          <li>Leaflet</li>
+          <li>HTML5 · CSS3 · JavaScript</li>
+        </ul>
+      </div>
+      <div class="cta-center">
+        <button class="pill pill-solid js-enter" type="button">Open the map <span class="arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Group 6 · Web GIS Applications (MET418) · COMSATS University Islamabad</span>
+      <span>Map data © OpenStreetMap contributors</span>
+    </footer>
+  </div>
+
+  <noscript><p style="position:fixed;inset:auto 1rem 1rem 1rem;z-index:99;background:#fff;color:#000;padding:1rem;border-radius:8px">This application needs JavaScript to display the map.</p></noscript>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // fills the stats strip on the map screen
+    fetch("/api/stats").then((r) => r.json()).then((s) => {
+      const v = { stops: s.stops_total, metro: s.stops_by_category.metro_station,
+                  routes: s.routes, coverage: s.coverage_500m_pct + "%" };
+      document.querySelectorAll("[data-hud]").forEach((el) => { el.textContent = v[el.dataset.hud]; });
+    }).catch(() => {});
+  </script>
+</body>
+</html>

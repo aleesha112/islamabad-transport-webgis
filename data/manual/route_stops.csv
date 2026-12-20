@@ -1,0 +1,10 @@
+route_code,route_name,route_type,seq,stop_id
+FR-07,FR-07,Feeder,1,46
+FR-07,FR-07,Feeder,2,178
+FR-07,FR-07,Feeder,3,179
+FR-07,FR-07,Feeder,4,180
+FR-07,FR-07,Feeder,5,181
+FR-07,FR-07,Feeder,6,87
+FR-07,FR-07,Feeder,7,90
+FR-02,FR-02,Feeder,1,193
+FR-02,FR-02,Feeder,2,182

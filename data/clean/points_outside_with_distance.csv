@@ -1,0 +1,11 @@
+﻿id,name,category,distance_m,verdict
+161,Koral Chowk,bus_stop,96,BORDER (keep)
+2,Faizabad,metro_station,200,BORDER (keep)
+190,Faizabad Bus Terminal,bus_terminal,329,BORDER (keep)
+189,Foreign Office Society,bus_stop,347,BORDER (keep)
+122,Margalla,bus_stop,745,BORDER (keep)
+116,Khudadad City,bus_stop,3126,OUTSIDE (remove or flag)
+115,Madni Chowk,bus_stop,3425,OUTSIDE (remove or flag)
+117,Pechs,bus_stop,5070,OUTSIDE (remove or flag)
+118,Mohri Patak,bus_stop,5903,OUTSIDE (remove or flag)
+3,Airport,metro_station,6960,OUTSIDE (remove or flag)

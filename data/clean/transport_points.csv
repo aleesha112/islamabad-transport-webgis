@@ -1,0 +1,287 @@
+﻿id,name,category,platform_count,lat,lon,source,name_original
+1,Stock Exchange,metro_station,1,33.711661,73.059377,Google My Maps (manual),Stock Exchange Metrobus Station
+2,Faizabad,metro_station,1,33.661301,73.082809,Google My Maps (manual),Faizabad Metro Station
+3,Airport,metro_station,1,33.555962,72.837364,Google My Maps (manual),Airport Metro Bus Station
+4,Parade Ground,metro_station,1,33.724721,73.08442,Google My Maps (manual),Parade Ground Metrobus Station
+5,Faiz Ahmed Faiz,metro_station,2,33.675825,73.054734,Google My Maps (manual),Faiz Ahmed Faiz Metro Bus Station | Faiz Ahmed Faiz Metro Bus Station (H-8 Entrance)
+6,7th Avenue,metro_station,2,33.718208,73.071915,Google My Maps (manual),"7th Avenue Metro Bus Station | 7th Avenue, Metro Station"
+7,NUST/G-13 West,metro_station,1,33.649544,72.981763,Google My Maps (manual),NUST/G-13 West Metro Bus Station
+8,Shaheed-e-Millat,metro_station,1,33.721344,73.077962,Google My Maps (manual),Shaheed-e-Millat Metro Bus Station
+9,Ibn-e-Sina G-9/3,metro_station,1,33.696217,73.037899,Google My Maps (manual),Ibn-e-Sina Metrobus Station G-9/3
+10,Kashmir Highway Station,bus_stop,1,33.684098,73.047958,Google My Maps (manual),Kashmir Highway Station
+11,Khayaban-e-Johar,metro_station,1,33.669162,73.059263,Google My Maps (manual),Khayaban-e-Johar Metro Bus Station
+12,Potohar,metro_station,1,33.661592,73.063746,Google My Maps (manual),Potohar Metro Station
+13,Mandi Morh,bus_stop,1,33.635727,73.032568,Google My Maps (manual),Mandi Morh
+14,Rawalpindi Bus Terminal,bus_terminal,1,33.635067,73.031363,Google My Maps (manual),Rawalpindi Bus Terminal
+15,Pir Wadahi,bus_stop,1,33.635885,73.031868,Google My Maps (manual),Pir Wadahi Bus Stop
+16,Pully Stop,bus_stop,1,33.637941,73.037624,Google My Maps (manual),Pully Stop
+17,CDA 1,bus_stop,1,33.640842,73.043466,Google My Maps (manual),CDA 1 Bus Stop
+18,CDA Stop,bus_stop,2,33.641481,73.04409,Google My Maps (manual),CDA Stop
+19,Khalid Hospital,bus_stop,2,33.644491,73.049496,Google My Maps (manual),Khalid Hospital Bus Stop
+20,Amin Town,bus_stop,1,33.64509,73.051384,Google My Maps (manual),Amin Town Bus Stop
+21,Kacha,bus_stop,1,33.645653,73.051102,Google My Maps (manual),Kacha Bus Stop
+22,Katarian Pull,bus_stop,4,33.646221,73.052759,Google My Maps (manual),Katarian Pull | Katarian Pull Bus Stop
+23,Katarian Chungi,bus_stop,2,33.648805,73.058117,Google My Maps (manual),Katarian Chungi
+24,Pindora Chungi,bus_stop,2,33.65195,73.064019,Google My Maps (manual),Pindora Chungi
+25,Iesco,bus_stop,1,33.647403,73.037623,Google My Maps (manual),Iesco
+26,I-10 Markaz,bus_stop,1,33.646265,73.037013,Google My Maps (manual),I-10 Markaz Bus Stop
+27,Kurang Road Stop,bus_stop,1,33.64371,73.030529,Google My Maps (manual),Kurang Road Stop
+28,Sabzi Mandi,bus_stop,1,33.63975,73.031201,Google My Maps (manual),Sabzi Mandi
+29,Mandi Morh,bus_stop,1,33.636756,73.034076,Google My Maps (manual),Mandi Morh
+30,I.J.P. Road,bus_stop,1,33.63454,73.030396,Google My Maps (manual),I.J.P. Road
+31,Fauji Colony,bus_stop,1,33.632868,73.027182,Google My Maps (manual),Fauji Colony
+32,Carriage Factory,bus_stop,1,33.630122,73.022803,Google My Maps (manual),Carriage Factory
+33,Pak Secretariat,metro_station,1,33.73491,73.091948,Google My Maps (manual),Pak Secretariat
+34,Said Pur Village,bus_stop,1,33.740548,73.067099,Google My Maps (manual),Said Pur Village
+35,F-6,bus_stop,1,33.735473,73.069593,Google My Maps (manual),F-6
+36,Murghzar Zoo,bus_stop,1,33.732021,73.062997,Google My Maps (manual),Murghzar Zoo
+37,Kohsar Road/F-7 Markaz,bus_stop,1,33.726785,73.052575,Google My Maps (manual),Kohsar Road/F-7 Markaz
+38,Parveen Shakir Road,bus_stop,1,33.722896,73.045049,Google My Maps (manual),Parveen Shakir Road
+39,Naval Complex,bus_stop,1,33.71915,73.03796,Google My Maps (manual),Naval Complex
+40,Fazaia Housing Scheme,bus_stop,1,33.709873,73.020878,Google My Maps (manual),Fazaia Housing Scheme
+41,F-9 Park,bus_stop,1,33.710003,73.028787,Google My Maps (manual),F-9 Park
+42,Shaheen Chowk,bus_stop,1,33.712231,73.02653,Google My Maps (manual),Shaheen Chowk
+43,Pakistan gate,bus_stop,1,33.702252,73.00883,Google My Maps (manual),Pakistan gate
+44,Katchery,metro_station,1,33.708957,73.039238,Google My Maps (manual),Katchery
+45,Imcb F-8,bus_stop,1,33.706375,73.041167,Google My Maps (manual),Imcb F-8
+46,PIMS,metro_station,1,33.70583,73.047757,Google My Maps (manual),PIMS Metro Station
+47,PIMS Bay 1,bus_stop,1,33.706036,73.048399,Google My Maps (manual),PIMS Bay 1
+48,Pims,bus_stop,1,33.705411,73.050566,Google My Maps (manual),Pims
+49,Children Hospital,bus_stop,1,33.705313,73.055619,Google My Maps (manual),Children Hospital
+50,Block 03 PHA Apartments,bus_stop,1,33.700621,73.058118,Google My Maps (manual),Block 03 PHA Apartments
+51,Rescue 15,bus_stop,1,33.700021,73.059626,Google My Maps (manual),Rescue 15
+52,TNT,bus_stop,2,33.697098,73.062175,Google My Maps (manual),TNT
+53,Zero Point,bus_stop,1,33.695613,73.069214,Google My Maps (manual),Zero Point
+54,Fire Brigade G-7,bus_stop,1,33.699433,73.073617,Google My Maps (manual),Fire Brigade G-7
+55,Salai Centre,bus_stop,1,33.702785,73.0665,Google My Maps (manual),Salai Centre
+56,Bank Colony,bus_stop,1,33.70044,73.061972,Google My Maps (manual),Bank Colony
+57,Sitara Market,bus_stop,1,33.705864,73.066935,Google My Maps (manual),Sitara Market
+58,Pully Stop,bus_stop,1,33.70697,73.070472,Google My Maps (manual),Pully Stop
+59,Tanki Stop,bus_stop,1,33.708247,73.067211,Google My Maps (manual),Tanki Stop
+60,Service Morh Stop,bus_stop,1,33.712381,73.065139,Google My Maps (manual),Service Morh Stop
+61,Iqbal Hall,bus_stop,1,33.709056,73.074927,Google My Maps (manual),Iqbal Hall
+62,7th Avenue Station,bus_stop,1,33.717887,73.071298,Google My Maps (manual),7th Avenue Station
+63,Unnamed stop (check),bus_stop,1,33.724477,73.086941,Google My Maps (manual),Unnamed stop (check)
+64,NADRA Chowk,bus_stop,1,33.719901,73.09555,Google My Maps (manual),NADRA Chowk
+65,ICB College,bus_stop,1,33.717332,73.089119,Google My Maps (manual),ICB College
+66,Metropolitan Corporation,bus_stop,1,33.715587,73.087837,Google My Maps (manual),Metropolitan Corporation
+67,Melody Market,bus_stop,1,33.714579,73.084342,Google My Maps (manual),Melody Market
+68,Abpara Market,bus_stop,1,33.709325,73.088776,Google My Maps (manual),Abpara Market
+69,Bari Imam Adda,bus_stop,1,33.70854,73.090179,Google My Maps (manual),Bari Imam Adda
+70,Aabpara,metro_station,1,33.708618,73.091065,Google My Maps (manual),Aabpara
+71,Youth Hostel,bus_stop,1,33.710142,73.091636,Google My Maps (manual),Youth Hostel
+72,F-10 Markaz,bus_stop,1,33.694518,73.01256,Google My Maps (manual),F-10 Markaz
+73,IMCG F-10/2,bus_stop,1,33.689466,73.003012,Google My Maps (manual),IMCG F-10/2
+74,F-10/F-11 Chowk,bus_stop,1,33.686745,72.996949,Google My Maps (manual),F-10/F-11 Chowk
+75,Major Road,bus_stop,1,33.685881,72.994119,Google My Maps (manual),Major Road
+76,OPF Girls College,bus_stop,1,33.68563,72.984957,Google My Maps (manual),OPF Girls College
+77,F-11 Markaz,bus_stop,1,33.68287,72.98885,Google My Maps (manual),F-11 Markaz
+78,Federal Government College,bus_stop,1,33.678935,72.996327,Google My Maps (manual),Federal Government College
+79,Wagon Stop,bus_stop,1,33.681996,73.020405,Google My Maps (manual),Wagon Stop
+80,College Morh,bus_stop,1,33.680964,73.018374,Google My Maps (manual),College Morh
+81,PHA Flats,bus_stop,1,33.675342,73.011805,Google My Maps (manual),PHA Flats
+82,Tanki Stop,bus_stop,1,33.674113,73.009883,Google My Maps (manual),Tanki Stop
+83,G-10/G-11,bus_stop,1,33.672989,73.007284,Google My Maps (manual),G-10/G-11
+84,Faizan-e-Madina G-11,bus_stop,1,33.669904,73.001973,Google My Maps (manual),Faizan-e-Madina G-11
+85,Mehrabad,bus_stop,1,33.666339,72.989695,Google My Maps (manual),Mehrabad
+86,A.K Bari Road,bus_stop,1,33.662253,73.002407,Google My Maps (manual),A.K Bari Road
+87,Police Foundation,metro_station,1,33.663389,73.006227,Google My Maps (manual),Police Foundation Metro Station
+88,G-10,bus_stop,1,33.667166,73.015351,Google My Maps (manual),G-10
+89,Hammad Uddin Road,bus_stop,1,33.674692,72.993377,Google My Maps (manual),Hammad Uddin Road
+90,NUST,metro_station,1,33.656867,72.992473,Google My Maps (manual),NUST Metro Station
+91,Nust,metro_station,1,33.655319,72.996627,Google My Maps (manual),Nust Metro Station
+92,G-13/4,bus_stop,1,33.649082,72.977619,Google My Maps (manual),G-13/4
+93,Usman Chowk,bus_stop,1,33.645783,72.955291,Google My Maps (manual),Usman Chowk Bus Stop
+94,Islamabad Chowk,bus_stop,1,33.64295,72.964062,Google My Maps (manual),Islamabad Chowk
+95,Golra Morh,metro_station,1,33.641637,72.962435,Google My Maps (manual),Golra Morh Metro Station
+96,Golra Morr,bus_stop,1,33.640654,72.961684,Google My Maps (manual),Golra Morr
+97,Sain Mirchoo Darbar H-13,bus_stop,1,33.639853,72.964582,Google My Maps (manual),Sain Mirchoo Darbar H-13
+98,Rawalpindi Bus Terminal,bus_terminal,1,33.627867,72.941504,Google My Maps (manual),Rawalpindi Bus Terminal
+99,"Faisal Movers, City Terminal, Islamabad",bus_terminal,1,33.628011,72.944318,Google My Maps (manual),"Faisal Movers, City Terminal, Islamabad"
+100,Chongi No 26,bus_stop,1,33.627628,72.934731,Google My Maps (manual),Chongi No 26 Bus Stop
+101,G-15/H-15,bus_stop,1,33.625513,72.930559,Google My Maps (manual),G-15/H-15
+102,G-16/H-16,bus_stop,1,33.620489,72.923133,Google My Maps (manual),G-16/H-16
+103,G-16/1,bus_stop,1,33.616487,72.91403,Google My Maps (manual),G-16/1
+104,Masjid Abu Al Qasim,bus_stop,1,33.609547,72.9004,Google My Maps (manual),Masjid Abu Al Qasim
+105,E-11 Street 12,bus_stop,1,33.70049,72.981215,Google My Maps (manual),E-11 Street 12
+106,Islamabad International Hospital,bus_stop,1,33.703324,72.968611,Google My Maps (manual),Islamabad International Hospital
+107,D-12 Markaz,bus_stop,1,33.700722,72.95075,Google My Maps (manual),D-12 Markaz
+108,Iesco D-12,bus_stop,1,33.697298,72.953562,Google My Maps (manual),Iesco D-12
+109,Islamabad Bus Terminal,bus_terminal,1,33.688941,72.9562,Google My Maps (manual),Islamabad Bus Terminal
+110,Golra sharif,bus_stop,1,33.689075,72.982119,Google My Maps (manual),Golra sharif
+111,Shah Allah Ditta,bus_stop,1,33.705551,72.929368,Google My Maps (manual),Shah Allah Ditta
+112,Golra Railway Station,railway_station,1,33.670569,72.947631,Google My Maps (manual),Golra Railway Station
+113,Tarnoul,bus_stop,1,33.650162,72.907667,Google My Maps (manual),Tarnoul
+114,Tarnol Railway Interchange,railway_station,1,33.649769,72.910788,Google My Maps (manual),Tarnol Railway Interchange
+115,Madni Chowk,bus_stop,1,33.601179,72.849918,Google My Maps (manual),Madni Chowk
+116,Khudadad City,bus_stop,1,33.601392,72.853502,Google My Maps (manual),Khudadad City
+117,Pechs,bus_stop,1,33.596273,72.832828,Google My Maps (manual),Pechs
+118,Mohri Patak,bus_stop,1,33.595392,72.823049,Google My Maps (manual),Mohri Patak
+119,B-17 Gate no. 1,bus_stop,1,33.687913,72.839644,Google My Maps (manual),B-17 Gate no. 1
+120,C-16,bus_stop,1,33.687427,72.875496,Google My Maps (manual),C-16
+121,B-17 Gate no. 2,bus_stop,1,33.69492,72.834548,Google My Maps (manual),B-17 Gate no. 2
+122,Margalla,bus_stop,1,33.703905,72.824407,Google My Maps (manual),Margalla
+123,Sangjani Railway Station,railway_station,1,33.696354,72.850404,Google My Maps (manual),Sangjani Railway Station
+124,C-14,bus_stop,1,33.695781,72.899729,Google My Maps (manual),C-14
+125,Faisal Masjid,bus_stop,1,33.727406,73.040138,Google My Maps (manual),Faisal Masjid
+126,F-6,bus_stop,1,33.734109,73.066542,Google My Maps (manual),F-6
+127,Aiwan e Sadar Colony,bus_stop,1,33.733907,73.108468,Google My Maps (manual),Aiwan e Sadar Colony
+128,Diplomatic Enclave Gate no 04,bus_stop,1,33.730854,73.110717,Google My Maps (manual),Diplomatic Enclave Gate no 04
+129,Nigerian Embassy,bus_stop,1,33.725378,73.104916,Google My Maps (manual),Nigerian Embassy
+130,Iran. British and Indian Embassy,bus_stop,1,33.723907,73.1094,Google My Maps (manual),Iran. British and Indian Embassy
+131,German. Indonesia and Barma Embassy,bus_stop,1,33.72299,73.104098,Google My Maps (manual),German. Indonesia and Barma Embassy
+132,Radio Pakistan,bus_stop,1,33.72224,73.100748,Google My Maps (manual),Radio Pakistan
+133,Thailand. Italy and France Embassy,bus_stop,1,33.717517,73.108419,Google My Maps (manual),Thailand. Italy and France Embassy
+134,Lodges Park,bus_stop,1,33.715964,73.098517,Google My Maps (manual),Lodges Park
+135,Foreign Affairs Office,bus_stop,1,33.712622,73.100946,Google My Maps (manual),Foreign Affairs Office
+136,Dhokri Chowk,bus_stop,1,33.711336,73.106167,Google My Maps (manual),Dhokri Chowk
+137,American Embassy,bus_stop,1,33.723573,73.116365,Google My Maps (manual),American Embassy
+138,Tajikistan and Poland Embassy,bus_stop,1,33.730355,73.124621,Google My Maps (manual),Tajikistan and Poland Embassy
+139,Qatar and Philippines Embassy,bus_stop,1,33.73044,73.133104,Google My Maps (manual),Qatar and Philippines Embassy
+140,C-Type Quaid e Azam Colony,bus_stop,1,33.744791,73.124857,Google My Maps (manual),C-Type Quaid e Azam Colony
+141,D-Type Quaid e Azam Colony,bus_stop,1,33.744763,73.120709,Google My Maps (manual),D-Type Quaid e Azam Colony
+142,Babul Quaid,bus_stop,1,33.74494,73.129509,Google My Maps (manual),Babul Quaid
+143,Bari Imam,bus_stop,1,33.743509,73.109435,Google My Maps (manual),Bari Imam
+144,Bari Imam Link Road,bus_stop,1,33.732577,73.148665,Google My Maps (manual),Bari Imam Link Road
+145,Malpur,bus_stop,1,33.729743,73.144569,Google My Maps (manual),Malpur
+146,Jillani,bus_stop,1,33.734891,73.167572,Google My Maps (manual),Jillani Bus Stop
+147,Barakahu Terminal,bus_terminal,1,33.735462,73.16548,Google My Maps (manual),Barakahu Terminal
+148,Shahdara,bus_stop,1,33.734789,73.159257,Google My Maps (manual),Shahdara
+149,Col. Ammanullah Road,bus_stop,1,33.73686,73.174714,Google My Maps (manual),Col. Ammanullah Road
+150,Bhera Pull,bus_stop,1,33.744909,73.189024,Google My Maps (manual),Bhera Pull
+151,Traders Colony,bus_stop,1,33.75382,73.205359,Google My Maps (manual),Traders Colony
+152,Phulgran,bus_stop,1,33.758036,73.212731,Google My Maps (manual),Phulgran
+153,Satra Meel,bus_stop,1,33.764234,73.222858,Google My Maps (manual),Satra Meel
+154,Satra Meel,bus_stop,1,33.763611,73.219349,Google My Maps (manual),Satra Meel Bus Stop
+155,Al Wadi Colony,bus_stop,1,33.762569,73.219324,Google My Maps (manual),Al Wadi Colony
+156,Punjab College,bus_stop,1,33.761207,73.218018,Google My Maps (manual),Punjab College
+157,Dhok Badam,bus_stop,1,33.758768,73.215513,Google My Maps (manual),Dhok Badam
+158,Akbar Niazi Hospital,bus_stop,1,33.757251,73.210827,Google My Maps (manual),Akbar Niazi Hospital
+159,EV-02 Stop,bus_stop,1,33.606306,73.132706,Google My Maps (manual),EV-02 Stop
+160,Koral Town,bus_stop,1,33.604061,73.132689,Google My Maps (manual),Koral Town
+161,Koral Chowk,bus_stop,1,33.604713,73.130727,Google My Maps (manual),Koral Chowk
+162,Gangal,bus_stop,1,33.612935,73.126095,Google My Maps (manual),Gangal
+163,Koral Town,bus_stop,1,33.609659,73.128522,Google My Maps (manual),Koral Town Bus Stop
+164,Fazaia,bus_stop,1,33.620627,73.120317,Google My Maps (manual),Fazaia Bus Stop
+165,Khanna Pul,bus_stop,1,33.627244,73.116792,Google My Maps (manual),Khanna Pul
+166,Khanna Pul,bus_stop,1,33.629176,73.115919,Google My Maps (manual),Khanna Pul
+167,Kuri Road,bus_stop,1,33.64272,73.10404,Google My Maps (manual),Kuri Road
+168,Iqbal Town,bus_stop,1,33.64583,73.101725,Google My Maps (manual),Iqbal Town
+169,Dhok Kala Khan,bus_stop,1,33.653279,73.095959,Google My Maps (manual),Dhok Kala Khan
+170,Faizabad,bus_stop,1,33.664545,73.086741,Google My Maps (manual),Faizabad
+171,Sanam Chowk,bus_stop,1,33.632724,73.126888,Google My Maps (manual),Sanam Chowk Bus Stop
+172,Burmma,bus_stop,1,33.633609,73.132687,Google My Maps (manual),Burmma Bus Stop
+173,Kashmir Chowk,bus_stop,1,33.70849,73.105211,Excel (manual),Kashmir Chowk
+174,F-6 Super Market,bus_stop,1,33.730452,73.076257,Excel (manual),F-6 Super Market
+175,F-8 Markaz,bus_stop,1,33.714313,73.036821,Excel (manual),F-8 Markaz
+176,G-6 Markaz,bus_stop,1,33.716078,73.085589,Excel (manual),G-6 Markaz
+177,G-7 Markaz,bus_stop,1,33.707396,73.067779,Excel (manual),G-7 Markaz
+178,G-8 Markaz,bus_stop,1,33.698278,73.048443,Excel (manual),G-8 Markaz
+179,G-9 Markaz,bus_stop,1,33.688614,73.034554,Excel (manual),G-9 Markaz
+180,G-10 Markaz,bus_stop,1,33.679887,73.018457,Excel (manual),G-10 Markaz
+181,G-11 Markaz,bus_stop,1,33.669796,72.997911,Excel (manual),G-11 Markaz
+182,I-8 Markaz,bus_stop,1,33.669052,73.074843,Excel (manual),I-8 Markaz
+183,E-11 Markaz,bus_stop,1,33.70248,72.976157,Excel (manual),E-11 Markaz
+184,Rawal Dam Chowk,bus_stop,1,33.691714,73.1128,Excel (manual),Rawal Dam Chowk
+185,Bhara Kahu,bus_stop,1,33.740225,73.180189,Excel (manual),Bhara Kahu
+186,Centaurus Mall,bus_stop,1,33.708061,73.049889,Excel (manual),Centaurus Mall
+187,Quaid-i-Azam University,bus_stop,1,33.747778,73.136468,Excel (manual),Quaid-i-Azam University
+188,Kachnar Park,bus_stop,1,33.673906,73.080611,Excel (manual),Kachnar Park Bus Stop
+189,Foreign Office Society,bus_stop,1,33.583265,72.932179,Excel (manual),Foreign Office Society
+190,Faizabad Bus Terminal,bus_terminal,1,33.660156,73.083352,Excel (manual),Faizabad Bus Terminal
+191,Daewoo Express Terminal,bus_terminal,1,33.662861,73.078675,Excel (manual),Daewoo Express Terminal
+192,Islamabad Railway Station,railway_station,1,33.66391,73.046914,Excel (manual),Islamabad Railway Station
+193,Sohan station,metro_station,1,33.663542,73.088701,Excel (manual),Sohan station
+194,Margalla Railway Station,railway_station,1,33.663589,73.047214,Excel (manual),Margalla Railway Station
+195,IJP,metro_station,1,33.656078,73.071967,Excel (manual),IJP Metro Bus Station
+196,Chaman,metro_station,1,33.690261,73.042908,Excel (manual),Chaman Metro Bus Station
+197,NHA,metro_station,1,33.67812,73.034286,Excel (manual),NHA Metro Bus Station
+198,IIUI,metro_station,1,33.667231,73.015491,Excel (manual),IIUI Metro Bus Station
+199,High Court,metro_station,1,33.667345,73.015418,Excel (manual),High Court Metro Bus Station
+200,26 Number Chungi,metro_station,1,33.632221,72.944732,Excel (manual),26 Number Chungi Metro Bus Station
+201,Gulberg Greens,bus_stop,1,33.598575,73.138089,Excel (manual),Gulberg Greens Bus Stop
+202,Lake View Park,bus_stop,1,33.723144,73.135444,Excel (manual),Lake View Park Bus Stop
+203,Garden Avenue,bus_stop,1,33.685547,73.107253,Google My Maps (new points),Garden Avenue
+204,Margalla Town,bus_stop,1,33.681219,73.1018,Google My Maps (new points),Margalla Town
+205,Rawal Chowk,bus_stop,1,33.687976,73.109679,Google My Maps (new points),Rawal Chowk Bus Stop
+206,Rawal Town,bus_stop,2,33.689138,73.112317,Google My Maps (new points),Rawal Town
+207,School Board Stop,bus_stop,1,33.688965,73.116479,Google My Maps (new points),School Board Stop
+208,Rawal Dam Colony,bus_stop,1,33.688346,73.120372,Google My Maps (new points),Rawal Dam Colony
+209,Rawal General and Dental Hospital,bus_stop,1,33.631592,73.121997,Google My Maps (new points),Rawal General and Dental Hospital
+210,Tarlai Farms,bus_stop,1,33.636934,73.141388,Google My Maps (new points),Tarlai Farms
+211,Post Office Tarlai,bus_stop,1,33.639295,73.149093,Google My Maps (new points),Post Office Tarlai
+212,Dak-Khana Stop,bus_stop,1,33.63924,73.152994,Google My Maps (new points),Dak-Khana Stop
+213,Tarlai Kalan School Stop,bus_stop,1,33.640389,73.156169,Google My Maps (new points),Tarlai Kalan School Stop
+214,Capt. Naeem Tufail Shaheed Chowk,bus_stop,2,33.644509,73.164193,Google My Maps (new points),Capt. Naeem Tufail Shaheed Chowk
+215,HBS General Hospital,bus_stop,1,33.645167,73.172319,Google My Maps (new points),HBS General Hospital
+216,Kulsoom General Hospital,bus_stop,1,33.645149,73.17728,Google My Maps (new points),Kulsoom General Hospital
+217,Ali Pur Bank Stop,bus_stop,1,33.645375,73.181031,Google My Maps (new points),Ali Pur Bank Stop
+218,Khaula Shaheed Model College,bus_stop,1,33.644982,73.188907,Google My Maps (new points),Khaula Shaheed Model College
+219,Satra Meel/ Frash Town,bus_stop,1,33.643034,73.198963,Google My Maps (new points),Satra Meel/ Frash Town
+220,Sultana Foundation,bus_stop,1,33.6429,73.202602,Google My Maps (new points),Sultana Foundation
+221,Jhang Sayedan,bus_stop,1,33.642721,73.207287,Google My Maps (new points),Jhang Sayedan
+222,Hafta Bazar/ Arslan Town,bus_stop,1,33.644998,73.21261,Google My Maps (new points),Hafta Bazar/ Arslan Town
+223,Thanda Pani,bus_stop,1,33.647316,73.220197,Google My Maps (new points),Thanda Pani
+224,Federal Town,bus_stop,1,33.651654,73.228631,Google My Maps (new points),Federal Town
+225,IMCG Thanda Pani,bus_stop,1,33.650344,73.225984,Google My Maps (new points),IMCG Thanda Pani
+226,Malaal Morh,bus_stop,1,33.651505,73.233948,Google My Maps (new points),Malaal Morh
+227,Aziz Market,bus_stop,1,33.653415,73.238771,Google My Maps (new points),Aziz Market
+228,Adda,bus_stop,1,33.6209,73.230967,Google My Maps (new points),Adda Bus Stop
+229,Chirah,bus_stop,1,33.633679,73.272929,Google My Maps (new points),Chirah Bus Stop
+230,Chirah Old Bus Stand,bus_stop,1,33.643932,73.283484,Google My Maps (new points),Chirah Old Bus Stand
+231,Pagh Chowk,bus_stop,1,33.584939,73.146211,Google My Maps (new points),Pagh Chowk
+232,Korang Town,bus_stop,1,33.581023,73.146315,Google My Maps (new points),Korang Town
+233,Soan,bus_stop,1,33.569402,73.157911,Google My Maps (new points),Soan Bus Stop
+234,Soan Gardens E Block,bus_stop,1,33.567645,73.159098,Google My Maps (new points),Soan Gardens E Block
+235,Naval Anchorage,bus_stop,1,33.562791,73.163581,Google My Maps (new points),Naval Anchorage Bus Stop
+236,Soan Gardens G Block,bus_stop,1,33.561231,73.163918,Google My Maps (new points),Soan Gardens G Block
+237,River Garden,bus_stop,1,33.55188,73.171122,Google My Maps (new points),River Garden Bus Stop
+238,River Gardens,bus_stop,1,33.550204,73.172169,Google My Maps (new points),River Gardens
+239,Sihala Police Station,bus_stop,1,33.542958,73.173512,Google My Maps (new points),Sihala Police Station
+240,Kaak Pul,bus_stop,1,33.54152,73.17869,Google My Maps (new points),Kaak Pul
+241,Cadet College Humak,bus_stop,1,33.543296,73.169643,Google My Maps (new points),Cadet College Humak
+242,Islamabad Model College for Girls Humak,bus_stop,1,33.542571,73.161173,Google My Maps (new points),Islamabad Model College for Girls Humak
+243,DHA Gate 10,bus_stop,1,33.542348,73.157775,Google My Maps (new points),DHA Gate 10
+244,Jamia Chowk,bus_stop,1,33.542027,73.153606,Google My Maps (new points),Jamia Chowk
+245,Java Road Stop,bus_stop,1,33.541591,73.149668,Google My Maps (new points),Java Road Stop
+246,Pulli Stop,bus_stop,1,33.541796,73.151874,Google My Maps (new points),Pulli Stop
+247,Burji Stop,bus_stop,1,33.541401,73.147059,Google My Maps (new points),Burji Stop
+248,Model Town Stop/Punjab Oil Mills,bus_stop,1,33.541138,73.14275,Google My Maps (new points),Model Town Stop/Punjab Oil Mills
+249,RC Chowk Main Stop,bus_stop,1,33.540834,73.14017,Google My Maps (new points),RC Chowk Main Stop
+250,Model Town Humak,bus_stop,1,33.540561,73.13686,Google My Maps (new points),Model Town Humak
+251,Humak Road,bus_stop,1,33.539184,73.126899,Google My Maps (new points),Humak Road
+252,Kahuta Humak Road Junction,bus_stop,1,33.538362,73.122516,Google My Maps (new points),Kahuta Humak Road Junction Bus Stop
+253,Suparco,bus_stop,1,33.520418,73.179675,Google My Maps (new points),Suparco
+254,T- Chowk,bus_stop,1,33.514471,73.179082,Google My Maps (new points),T- Chowk
+255,Qasim Abad,bus_stop,1,33.492603,73.206465,Google My Maps (new points),Qasim Abad
+256,Rawat,bus_stop,1,33.488577,73.196824,Google My Maps (new points),Rawat Bus Stop
+257,Rawat,bus_stop,1,33.49213,73.197363,Google My Maps (new points),Rawat
+258,Rawat,bus_stop,2,33.496775,73.196396,Google My Maps (new points),Rawat Bridge Bus Stop | Rawat Bus Stop
+259,Siyali,bus_stop,1,33.498693,73.164428,Google My Maps (new points),Siyali Bus Stop
+260,Bunah Mohra,bus_stop,1,33.501386,73.156189,Google My Maps (new points),Bunah Mohra Bus Stop
+261,Apra Mohra,bus_stop,1,33.503524,73.16107,Google My Maps (new points),Apra Mohra Bus Stop
+262,Nur Railway Station,railway_station,1,33.629183,73.013131,Google My Maps (new points),Nur Railway Station
+263,Kohinoor Mill Colony,bus_stop,1,33.61637,72.987207,Google My Maps (new points),Kohinoor Mill Colony
+264,Mughal Chowk,bus_stop,1,33.610844,72.964866,Google My Maps (new points),Mughal Chowk
+265,I-14/1 Park,bus_stop,1,33.608896,72.963017,Google My Maps (new points),I-14/1 Park
+266,Rafiullah Shaheed Chowk,bus_stop,1,33.606558,72.960617,Google My Maps (new points),Rafiullah Shaheed Chowk
+267,I-16 Markaz,bus_stop,1,33.597721,72.939928,Google My Maps (new points),I-16 Markaz
+268,PHA Apartments,bus_stop,1,33.595283,72.934844,Google My Maps (new points),PHA Apartments
+269,I-16,bus_stop,1,33.589966,72.925342,Google My Maps (new points),I-16
+270,Noon Village,bus_stop,1,33.587713,72.926775,Google My Maps (new points),Noon Village
+271,Aari Syedan,bus_stop,1,33.573837,73.281961,Google My Maps (new points),Aari Syedan
+272,Dhok Munshi Sherbaz,bus_stop,1,33.570073,73.277736,Google My Maps (new points),Dhok Munshi Sherbaz
+273,Chakian,bus_stop,1,33.56683,73.257704,Google My Maps (new points),Chakian
+274,Miana Thub,bus_stop,1,33.566242,73.253745,Google My Maps (new points),Miana Thub
+275,Gher Mor,bus_stop,1,33.563748,73.245018,Google My Maps (new points),Gher Mor Bus Stop
+276,Her Do Gher,bus_stop,1,33.562425,73.24119,Google My Maps (new points),Her Do Gher
+277,Her Do Gher School Stop,bus_stop,1,33.561518,73.238046,Google My Maps (new points),Her Do Gher School Stop
+278,Mughal Choak,bus_stop,1,33.55976,73.23246,Google My Maps (new points),Mughal Choak
+279,Markaz Stop,bus_stop,1,33.557838,73.226806,Google My Maps (new points),Markaz Stop
+280,Sihala School Stop,bus_stop,1,33.556891,73.223709,Google My Maps (new points),Sihala School Stop
+281,Hoon Dhamial,bus_stop,1,33.554549,73.216351,Google My Maps (new points),Hoon Dhamial
+282,Sihala Railway Crossing,bus_stop,1,33.550758,73.204055,Google My Maps (new points),Sihala Railway Crossing
+283,Sihala Railway Station,railway_station,1,33.549376,73.206245,Google My Maps (new points),Sihala Railway Station
+284,Sood Gangal,bus_stop,1,33.498835,73.226052,Google My Maps (new points),Sood Gangal
+285,Dhoke Shah Alam,bus_stop,1,33.4601,73.21071,Google My Maps (new points),Dhoke Shah Alam Bus Stop
+286,Rawat Chakbeli Road,bus_stop,1,33.47777,73.196185,Google My Maps (new points),Rawat Chakbeli Road Bus Stop
