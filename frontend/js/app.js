@@ -381,7 +381,7 @@
     const marker = e.target, popup = e.popup;
     try {
       const f = await api(`/api/stops/${marker.stopId}`, true);
-      popup.setContent(stopPopupHtml(f.properties));
+      popup.setContent(stopPopupHtml(f.properties, f.geometry.coordinates));
       const btn = popup.getElement() && popup.getElement().querySelector('[data-act="nearby"]');
       if (btn) btn.addEventListener("click", () => {
         marker.closePopup();
@@ -393,7 +393,8 @@
     }
   }
 
-  function stopPopupHtml(p) {
+  function stopPopupHtml(p, coords) {
+    const [lon, lat] = coords || [];
     const def = CAT[p.category] || { label: p.category, color: "#94a3b8" };
     const chips = (p.routes || []).map((r) =>
       `<span class="rchip" style="--c:${routeColor(r.code)}">${esc(routeLabel(r))}</span>`).join("");
@@ -401,6 +402,8 @@
       <h3 class="pop-title">${esc(p.name)}</h3>
       <span class="chip" style="--c:${def.color}"><i></i>${esc(def.label)}</span>
       <div class="pop-rows">
+        <div><span>Latitude</span><b>${lat != null ? Number(lat).toFixed(6) : "-"}</b></div>
+        <div><span>Longitude</span><b>${lon != null ? Number(lon).toFixed(6) : "-"}</b></div>
         <div><span>Platforms mapped</span><b>${esc(p.platform_count)}</b></div>
         <div><span>Sector</span><b>${p.sector ? esc(p.sector) : "Not in mapped sectors"}</b></div>
         <div><span>Source</span><b>${esc(p.source || "Manual collection")}</b></div>
