@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "index.py": {
+      "includeFiles": "frontend/**",
+      "maxDuration": 60
+    }
+  }
+}
